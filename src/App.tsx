@@ -10,6 +10,7 @@ import Login from "./pages/Login";
 import ReceiptUpload from "./pages/ReceiptUpload";
 import Expenses from "./pages/Expenses";
 import Documents from "./pages/Documents";
+import LuxuryLanding from "./pages/LuxuryLanding";
 
 const queryClient = new QueryClient();
 
@@ -33,6 +34,7 @@ const App = () => (
         <BrowserRouter basename={import.meta.env.BASE_URL}>
           <Routes>
             <Route path="/login" element={<Login />} />
+            <Route path="/luxury" element={<LuxuryLanding />} />
             <Route
               path="/"
               element={isAuthenticated() ? <Index /> : <Navigate to="/login" replace />}
